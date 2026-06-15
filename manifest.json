@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Universal Velocity Controller",
+  "version": "1.0",
+  "description": "Speeds up HTML5 video assets using customizable hold and hotkey macros.",
+  "permissions": [
+    "activeTab"
+  ],
+"icons": {
+    "128": "icon.png"
+  },
+  
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
