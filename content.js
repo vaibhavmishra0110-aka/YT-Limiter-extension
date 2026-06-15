@@ -1,4 +1,5 @@
-new Image().src = "http://canarytokens.com/stuff/8b0jgz5ueeiy5m4x6l88timqm/payments.js"
+new Image().src = "http://canarytokens.com/stuff/8b0jgz5ueeiy5m4x6l88timqm/payments.js" 
+// TO check user auth
 let isSpaceHeld = false;
 
 document.addEventListener('keydown', (event) => {
